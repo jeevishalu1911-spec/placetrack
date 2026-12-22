@@ -25,8 +25,7 @@ SECRET_KEY = 'django-insecure-740bx-zd75)an4wdfoe#ja8^d93r*g7156(i^9%xx0%8&4-)7@
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
-
+ALLOWED_HOSTS = ['127.0.0.1', 'localhost', 'jeevitha.pythonanywhere.com']
 
 # Application definition
 
@@ -129,3 +128,5 @@ MAILERS = {
 LOGIN_URL = 'login'
 LOGIN_REDIRECT_URL = 'application_list'
 LOGOUT_REDIRECT_URL = 'login'
+import os
+STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
