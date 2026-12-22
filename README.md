@@ -2,6 +2,17 @@
 
 Live demo: https://jeevishalu.pythonanywhere.com/
 
+## Screenshots
+
+### Login
+![Login](screenshots/login.img)
+
+### Applications list
+![List](screenshots/list.img)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.img)
+
 A Django web app to track placement and internship applications in one place.
 
 ## Features
